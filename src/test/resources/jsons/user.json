@@ -1,0 +1,6 @@
+{
+    "email": "{{email}}",
+    "name": "Tom",
+    "status": "active",
+    "gender": "male"
+}
